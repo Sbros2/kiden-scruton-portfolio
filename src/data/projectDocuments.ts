@@ -7,7 +7,8 @@ export const projectDocuments:Record<string,ProjectDocument[]>={
  {title:'CRCE SolidWorks assembly & parts',href:'https://raw.githubusercontent.com/Sbros2/kiden-scruton-portfolio/main/public/documents/crce-solidworks-assembly.zip',format:'ZIP',description:'Original engine assembly and six component files: block, piston, connecting rod, crank, connecting-rod pin, and pin cap. Requires compatible CAD software.'}
  ],
  'ai-assisted-motion-control':[
- {title:'AI-enhanced motion control — final draft',href:'https://raw.githubusercontent.com/Sbros2/kiden-scruton-portfolio/main/public/documents/ai-motion-control-manuscript.pdf',format:'PDF',description:'Final draft of IMECE2026-193162, with the actuator setup, iterative tuning procedure, physical results, simulation comparison, and author credits.'}
+ {title:'ASME IMECE 2026 conference listing',href:'https://imece.secure-platform.com/a/solicitations/281/sessiongallery/24906/application/193162',format:'WEB',description:'Official ASME technical paper listing for IMECE2026-193162.'},
+ {title:'AI-enhanced motion control — manuscript',href:'https://raw.githubusercontent.com/Sbros2/kiden-scruton-portfolio/main/public/documents/ai-motion-control-manuscript.pdf',format:'PDF',description:'Final draft of IMECE2026-193162, with the actuator setup, iterative tuning procedure, physical results, simulation comparison, and author credits.'}
  ],
  '2025-08-12-pcb-demo':[
   {title:'PSpice simulation study',href:'https://raw.githubusercontent.com/Sbros2/kiden-scruton-portfolio/main/public/documents/piezo-pspice-study.docx',format:'DOCX',description:'Original AC sweeps, transient and FFT studies, load comparison, dual-channel design, and PCB layout rendering. Historical research notes; the amplifier work remained simulated.'},
